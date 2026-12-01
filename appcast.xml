@@ -5,14 +5,14 @@
     <link>https://github.com/cyberdan4ik/DynamicPoint-Updates/releases</link>
     <description>Dynamic Point updates</description>
     <item>
-      <title>Dynamic Point 1.14.6</title>
-      <link>https://github.com/cyberdan4ik/DynamicPoint-Updates/releases/tag/v1.14.6</link>
-      <sparkle:version>54</sparkle:version>
-      <sparkle:shortVersionString>1.14.6</sparkle:shortVersionString>
+      <title>Dynamic Point 1.14.7</title>
+      <link>https://github.com/cyberdan4ik/DynamicPoint-Updates/releases/tag/v1.14.7</link>
+      <sparkle:version>55</sparkle:version>
+      <sparkle:shortVersionString>1.14.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <pubDate>Mon, 30 Nov 2026 20:06:49 +0000</pubDate>
-      <enclosure url="https://github.com/cyberdan4ik/DynamicPoint-Updates/releases/download/v1.14.6/DynamicPoint-v1.14.6.zip"
-                 sparkle:edSignature="+80BT88ZMdYad9a7e+qrbUywoR2a1C6NKEPwO1nVKvfBW8UXCVaEf/PiPEVmXHqy5ctvQf8SxiqUEOSX03PyBQ==" length="3030315" type="application/octet-stream" />
+      <pubDate>Tue, 01 Dec 2026 22:10:56 +0000</pubDate>
+      <enclosure url="https://github.com/cyberdan4ik/DynamicPoint-Updates/releases/download/v1.14.7/DynamicPoint-v1.14.7.zip"
+                 sparkle:edSignature="AGNMVfaXLC9sJKpsFW6I2fGCRk+iPfnwcH5tP5q7t7cSZvCdLr0Fi/HiH5PgjGJbpwqP89yrMoFwmqMSwJ15CA==" length="3068490" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
